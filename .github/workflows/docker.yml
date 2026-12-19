@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build and push Docker image
-        uses: TBXark/docker-action@0f436866f96a7edf5ee581edca2365288ef002c6
+        uses: TBXark/docker-action@0f436866f96a7edf5ee581edca2365288ef002c6 # v1.0.1
         with:
           version: ${{ github.event.inputs.version || 'latest' }}
           docker_registry: ghcr.io
